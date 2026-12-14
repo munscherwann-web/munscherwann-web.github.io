@@ -1,0 +1,43 @@
+body, head {
+    background-color: black;
+    color: white; 
+}
+
+h1 {
+    font-family:arial;
+    font-weight: bold(300);
+    text-align: center;
+}
+
+h3 {
+    font-family:arial;
+    text-align: center;
+}
+
+p {
+    font-family:arial;
+    text-align: center;
+}
+
+table{
+    border-collapse: collapse;
+    margin: auto;
+}
+
+.Titre {
+    border: 1px solid white;
+    padding: 15px
+}
+
+.Tableau {
+    width: 100%; 
+    table-layout: fixed;
+    border-collapse: collapse;
+}
+
+td {
+    border: 1px solid white;
+    padding: 15px;
+    width: 25%;
+    text-align: center;
+}
